@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PitchFlow - AI 보컬 트레이닝 | 실시간 음정 분석 & 성대 건강 평가</title>
+    <title>PitchFlow - 무료 30초 보컬 체크와 음정 연습</title>
     <meta name="description"
-        content="PitchFlow는 AI 기반 실시간 음정 분석, 비브라토 감지, 성대 건강 평가(Jitter, Shimmer, HNR, CPP)를 제공하는 무료 보컬 트레이닝 앱입니다. YIN 알고리즘 기반 정밀 피치 분석과 30가지+ AI 코칭.">
+        content="한 소절을 부르면 음정 정확도, cent 편차, 현재 음역과 다음 연습을 보여주는 무료 Android 보컬 트레이닝 앱입니다.">
     <meta name="keywords"
-        content="보컬 트레이닝, 음정 분석, 피치 감지, 성대 건강, AI 코칭, 노래 연습, 비브라토, PitchFlow, pitch detection app, vocal training, vocal health, singing app, free">
+        content="보컬 트레이닝, 음정 분석, 피치 감지, 30초 보컬 체크, 노래 연습, 비브라토, PitchFlow, pitch detection app, vocal training, singing app, free">
     <meta name="robots" content="index, follow">
     <meta name="author" content="JejuBucketList">
     <meta name="theme-color" content="#D98A8A">
@@ -22,12 +22,14 @@
     <!-- 캐노니컬 및 다국어 -->
     <link rel="canonical" href="https://misebear.github.io/pitchflow-landing/">
     <link rel="alternate" hreflang="ko" href="https://misebear.github.io/pitchflow-landing/">
-    <link rel="alternate" hreflang="en" href="https://misebear.github.io/pitchflow-landing/">
+    <link rel="alternate" hreflang="en" href="https://misebear.github.io/pitchflow-landing/en/30-second-vocal-check/">
+    <link rel="alternate" hreflang="pt-BR" href="https://misebear.github.io/pitchflow-landing/pt-br/verificador-vocal-30-segundos/">
+    <link rel="alternate" hreflang="hi" href="https://misebear.github.io/pitchflow-landing/hi/30-second-vocal-check/">
     <link rel="alternate" hreflang="x-default" href="https://misebear.github.io/pitchflow-landing/">
     <!-- Open Graph -->
-    <meta property="og:title" content="PitchFlow - AI 보컬 트레이닝 | 무료 음정 분석 & 성대 건강 평가">
+    <meta property="og:title" content="PitchFlow - 무료 30초 보컬 체크">
     <meta property="og:description"
-        content="YIN 알고리즘 기반 실시간 음정 분석, 30가지+ AI 코칭, 성대 건강 평가(Jitter/Shimmer/HNR/CPP)를 무료로. 지금 다운로드하세요.">
+        content="한 소절을 부르고 오늘 흔들린 음정과 다음 연습을 바로 확인하세요.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://misebear.github.io/pitchflow-landing/">
     <meta property="og:site_name" content="PitchFlow">
@@ -36,12 +38,9 @@
     <meta property="og:image" content="https://misebear.github.io/pitchflow-landing/favicon.svg">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PitchFlow - AI 보컬 트레이닝">
-    <meta name="twitter:description" content="실시간 음정 분석 & AI 코칭으로 노래 실력을 업그레이드하세요. 무료!">
+    <meta name="twitter:title" content="PitchFlow - 무료 30초 보컬 체크">
+    <meta name="twitter:description" content="한 소절을 부르고 오늘의 음정과 다음 연습을 확인하세요.">
     <meta name="twitter:image" content="https://misebear.github.io/pitchflow-landing/favicon.svg">
-    <!-- 글로벌 검색 최적화 (영어) -->
-    <meta name="description" lang="en"
-        content="PitchFlow is a free AI-powered vocal training app with real-time pitch detection (YIN algorithm), vocal health assessment (Jitter, Shimmer, HNR, CPP), vibrato waveform analysis, and 30+ AI coaching feedback types.">
     <!-- 구조화 데이터 (JSON-LD) -->
     <script type="application/ld+json">
     {
@@ -55,13 +54,9 @@
         "price": "0",
         "priceCurrency": "KRW"
       },
-      "description": "AI 기반 실시간 음정 분석, 비브라토 감지, 성대 건강 평가를 제공하는 무료 보컬 트레이닝 앱",
+      "description": "한 소절로 음정 정확도, cent 편차, 현재 음역과 다음 연습을 확인하는 무료 보컬 트레이닝 앱",
       "url": "https://play.google.com/store/apps/details?id=com.pitchflow.vocal",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "ratingCount": "1"
-      }
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.pitchflow.vocal"
     }
     </script>
     <!-- 폰트 & 스타일 -->
@@ -95,7 +90,7 @@
             </a>
             <div class="nav-links">
                 <a href="#features">기능</a>
-                <a href="#vocal-health">성대 건강</a>
+                <a href="#vocal-health">보컬 웰니스</a>
                 <a href="#ai-coaching">AI 코칭</a>
                 <a href="#download" class="nav-cta">무료 다운로드</a>
             </div>
@@ -115,18 +110,18 @@
             <div class="hero-content">
                 <div class="hero-badge">
                     <span class="badge-dot"></span>
-                    <span>AI 기반 보컬 트레이닝</span>
+                    <span>무료 30초 보컬 체크</span>
                 </div>
                 <h1 class="hero-title">
-                    당신의 목소리를<br>
-                    <span class="gradient-text">완벽하게</span> 분석합니다
+                    한 소절을 부르고<br>
+                    <span class="gradient-text">오늘의 음정</span>을 확인하세요
                 </h1>
                 <p class="hero-desc">
-                    실시간 음정 감지, 비브라토 분석, 성대 건강 평가까지.<br>
-                    AI가 당신만을 위한 30가지+ 맞춤 피드백을 제공합니다.
+                    음정 정확도와 cent 편차를 확인하고<br>
+                    바로 이어서 할 다음 연습을 안내받으세요.
                 </p>
                 <div class="hero-actions">
-                    <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal" class="btn btn-primary"
+                    <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dorganic%26utm_campaign%3Dko_home_v150" class="btn btn-primary"
                         target="_blank" rel="noopener">
                         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
                             <path
@@ -143,8 +138,8 @@
                 </div>
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-value">30+</span>
-                        <span class="stat-label">AI 피드백</span>
+                        <span class="stat-value">30초</span>
+                        <span class="stat-label">첫 보컬 체크</span>
                     </div>
                     <div class="stat-divider"></div>
                     <div class="stat">
@@ -153,8 +148,8 @@
                     </div>
                     <div class="stat-divider"></div>
                     <div class="stat">
-                        <span class="stat-value">4종</span>
-                        <span class="stat-label">성대 건강 지표</span>
+                        <span class="stat-value">기기 내</span>
+                        <span class="stat-label">음성 분석</span>
                     </div>
                 </div>
             </div>
@@ -233,16 +228,16 @@
         </div>
     </section>
 
-    <!-- 성대 건강 섹션 -->
+    <!-- 보컬 웰니스 참고 지표 섹션 -->
     <section class="vocal-health" id="vocal-health">
         <div class="section-container">
             <div class="vocal-health-layout">
                 <div class="vh-content">
                     <span class="section-tag">독보적 기능</span>
-                    <h2 class="section-title">전문가급<br><span class="gradient-text">성대 건강 평가</span></h2>
+                    <h2 class="section-title">연습 전후에 보는<br><span class="gradient-text">보컬 웰니스 참고 지표</span></h2>
                     <p class="section-desc">
-                        병원에서나 쓰이던 전문 음성 분석 지표를 앱에서 바로 확인하세요.
-                        Jitter, Shimmer, HNR, CPP — 4가지 핵심 지표로 성대 건강 상태를 종합 평가합니다.
+                        Jitter, Shimmer, HNR, CPP를 연습 참고값으로 확인하세요.
+                        의료 진단이 아니며 무리한 발성을 피하고 연습 강도를 조절하는 보조 신호입니다.
                     </p>
                     <div class="health-metrics">
                         <div class="metric">
@@ -295,12 +290,12 @@
                         </svg>
                         <div class="score-text">
                             <span class="score-value" id="scoreValue">92</span>
-                            <span class="score-label">성대 건강 점수</span>
+                            <span class="score-label">보컬 웰니스 참고 점수</span>
                         </div>
                     </div>
                     <div class="health-status">
                         <span class="status-badge good">✅ 양호</span>
-                        <p>전반적으로 성대 상태가 건강합니다</p>
+                        <p>이번 측정값이 비교적 안정적입니다</p>
                     </div>
                 </div>
             </div>
@@ -387,7 +382,7 @@
                             <td>✅</td>
                         </tr>
                         <tr>
-                            <td>성대 건강 평가</td>
+                            <td>보컬 웰니스 참고 지표</td>
                             <td class="highlight">✅</td>
                             <td>❌</td>
                             <td>✅</td>
@@ -422,7 +417,7 @@
             <div class="cta-content">
                 <h2 class="cta-title">지금 바로 시작하세요</h2>
                 <p class="cta-desc">무료로 다운로드하고, AI와 함께 보컬 실력을 한 단계 업그레이드하세요.</p>
-                <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal"
+                <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dorganic%26utm_campaign%3Dko_home_v150"
                     class="btn btn-primary btn-large" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
                         <path
@@ -455,13 +450,13 @@
                     </svg>
                     <span class="logo-text"><span class="logo-pitch">Pitch</span><span
                             class="logo-flow">Flow</span></span>
-                    <p>AI 기반 프리미엄 보컬 트레이닝</p>
+                    <p>무료 30초 보컬 체크와 매일의 음정 연습</p>
                 </div>
                 <div class="footer-links">
                     <div class="footer-col">
                         <h4>제품</h4>
                         <a href="#features">기능</a>
-                        <a href="#vocal-health">성대 건강</a>
+                        <a href="#vocal-health">보컬 웰니스</a>
                         <a href="#ai-coaching">AI 코칭</a>
                     </div>
                     <div class="footer-col">
@@ -472,7 +467,7 @@
                     </div>
                     <div class="footer-col">
                         <h4>다운로드</h4>
-                        <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal"
+                        <a href="https://play.google.com/store/apps/details?id=com.pitchflow.vocal&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dorganic%26utm_campaign%3Dko_home_v150"
                             target="_blank">Google Play</a>
                     </div>
                 </div>
